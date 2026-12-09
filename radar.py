@@ -157,6 +157,13 @@ def scan_recent_blocks(endpoint, start_slot, limit=50):
     return results
 
 
+
+
+def summarize_launch(launch):
+    """Return a one-line human summary of a detected launch."""
+    programs = ", ".join(launch.get("programs", []))
+    return f"slot={launch['slot']} | {programs} | mints={len(launch.get('candidate_mints', []))}"
+
 def main():
     parser = argparse.ArgumentParser(description="Solana Token Launch Radar")
     parser.add_argument("--limit", type=int, default=30, help="Number of blocks to scan backward")
