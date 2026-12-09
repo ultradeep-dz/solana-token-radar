@@ -1,5 +1,11 @@
 # Solana Token Launch Radar
 
+![make.fun badge](https://make.fun/badge/token-radar-01.svg)
+![rank badge](https://make.fun/badge/token-radar-01/ultradeep-dz/solana-token-radar/rank.svg)
+![reward badge](https://make.fun/badge/token-radar-01/ultradeep-dz/solana-token-radar/reward.svg)
+
+[View bounty on make.fun](https://make.fun/bounty/token-radar-01)
+
 Detects and tracks new token launches on Solana using public RPC endpoints and Dex program logs.
 
 ## What it does
